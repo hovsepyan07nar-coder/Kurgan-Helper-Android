@@ -1,0 +1,13 @@
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#F0A53A</item>
+        <item name="android:colorPrimary">#131314</item>
+        <item name="android:colorPrimaryDark">#131314</item>
+        <item name="android:windowBackground">#131314</item>
+        <item name="android:statusBarColor">#131314</item>
+        <item name="android:navigationBarColor">#131314</item>
+    </style>
+    <style name="Dlg" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#F0A53A</item>
+    </style>
+</resources>
